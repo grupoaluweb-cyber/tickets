@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aluweb · Enviar ticket</title>
-<meta name="theme-color" content="#0b5cab">
+<meta name="theme-color" content="#26354f">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -12,12 +12,14 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f5f7;color:#1c2530}
   .wrap{max-width:460px;margin:0 auto;padding:18px}
-  h1{font-size:20px;margin:6px 0 16px}
+  h1{font-size:20px;margin:6px 0 16px;color:#26354f}
+  .cab{text-align:center;padding:6px 0 10px;border-bottom:3px solid #4ab8bf;margin-bottom:14px}
+  .cab img{height:48px}
   .card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
   label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
   select,input[type=password],input[type=text],textarea{width:100%;padding:14px;font-size:17px;border:1px solid #c7d0d9;border-radius:10px;background:#fff}
-  button{width:100%;padding:16px;font-size:17px;font-weight:600;border:0;border-radius:12px;background:#0b5cab;color:#fff;margin-top:16px}
-  button.sec{background:#e4ebf2;color:#0b3d6e;margin-top:8px}
+  button{width:100%;padding:16px;font-size:17px;font-weight:600;border:0;border-radius:12px;background:#26354f;color:#fff;margin-top:16px}
+  button.sec{background:#e3f2f4;color:#26354f;margin-top:8px}
   button:disabled{opacity:.5}
   .fila{display:flex;gap:8px}.fila button{margin-top:8px}
   .msg{margin-top:12px;color:#b3261e;font-size:15px;min-height:20px}
@@ -32,7 +34,8 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>Aluweb · Enviar ticket</h1>
+  <div class="cab"><img src="logo-cab.png" alt="Grupo Aluweb"></div>
+  <h1>Enviar ticket</h1>
 
   <div id="pLogin" class="card">
     <label for="nombre">¿Quién eres?</label>
